@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | SparkOn_AR</title>
+    <title>Unity Web Player | SparkOn_AR_Dev</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <!-- 도착 화면 글꼴은 첫 그림에 바로 쓰이도록 미리 받는다 -->
     <link rel="preload" href="TemplateData/fonts/Pretendard-arrive.woff2" as="font" type="font/woff2" crossorigin>
@@ -32,7 +32,7 @@
       <div id="unity-footer">
         <div id="unity-logo-title-footer"></div>
         <div id="unity-fullscreen-button"></div>
-        <div id="unity-build-title">SparkOn_AR</div>
+        <div id="unity-build-title">SparkOn_AR_Dev</div>
       </div>
     </div>
     <script>
@@ -85,9 +85,10 @@
         dataUrl: buildUrl + "/build_sparkonWeb.data.unityweb",
         frameworkUrl: buildUrl + "/build_sparkonWeb.framework.js.unityweb",
         codeUrl: buildUrl + "/build_sparkonWeb.wasm.unityweb",
+        symbolsUrl: buildUrl + "/build_sparkonWeb.symbols.json.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "minigate",
-        productName: "SparkOn_AR",
+        productName: "SparkOn_AR_Dev",
         productVersion: "0.1.7",
         showBanner: unityShowBanner,
         // Application.persistentDataPath(/idbfs/<hash>) 로의 쓰기를 IndexedDB 에
