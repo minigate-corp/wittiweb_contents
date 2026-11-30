@@ -18,7 +18,6 @@
     <type fullname="SoundSignalReceiver" preserve="all" />
     <type fullname="StringSignalEmitter" preserve="all" />
     <type fullname="StringSignalReceiver" preserve="all" />
-    <type fullname="SuperScrollView.LoopListView2" preserve="all" />
     <type fullname="TouchEffectControl" preserve="all" />
     <type fullname="UIWorldDragDropItem" preserve="all" />
     <type fullname="WorkBook_EnglishKeyword" preserve="all" />
@@ -98,10 +97,8 @@
     <type fullname="WorkBookInfoData" preserve="all" />
     <type fullname="WorkBookLobbyManager" preserve="all" />
     <type fullname="WorkBookLobbyView" preserve="all" />
-    <type fullname="WorkbookSelectItem" preserve="all" />
     <type fullname="WorldDragDropController" preserve="all" />
     <type fullname="WV_UIMamager" preserve="all" />
-    <type fullname="SuperScrollView.ItemPrefabConfData" preserve="nothing" serialized="true" />
     <type fullname="Workbook10_Level1_Manager/DropRound" preserve="nothing" serialized="true" />
     <type fullname="Workbook10_Level1_Manager/FruitPrefab" preserve="nothing" serialized="true" />
     <type fullname="Workbook10_Level1_Manager/WordRound" preserve="nothing" serialized="true" />
@@ -150,11 +147,11 @@
     <type fullname="Unity.Cinemachine.CinemachineFollow" preserve="all" />
     <type fullname="Unity.Cinemachine.CinemachineRotationComposer" preserve="all" />
     <type fullname="Unity.Cinemachine.CameraTarget" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineBlendDefinition" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineBrain/LensModeOverrideSettings" preserve="nothing" serialized="true" />
     <type fullname="Unity.Cinemachine.LensSettings" preserve="nothing" serialized="true" />
     <type fullname="Unity.Cinemachine.LensSettings/PhysicalSettings" preserve="nothing" serialized="true" />
     <type fullname="Unity.Cinemachine.PrioritySettings" preserve="nothing" serialized="true" />
-    <type fullname="Unity.Cinemachine.CinemachineBlendDefinition" preserve="nothing" serialized="true" />
-    <type fullname="Unity.Cinemachine.CinemachineBrain/LensModeOverrideSettings" preserve="nothing" serialized="true" />
     <type fullname="Unity.Cinemachine.LookaheadSettings" preserve="nothing" serialized="true" />
     <type fullname="Unity.Cinemachine.ScreenComposerSettings" preserve="nothing" serialized="true" />
     <type fullname="Unity.Cinemachine.ScreenComposerSettings/DeadZoneSettings" preserve="nothing" serialized="true" />
@@ -258,7 +255,6 @@
     <type fullname="UnityEngine.Light" preserve="all" />
     <type fullname="UnityEngine.LightingSettings" preserve="all" />
     <type fullname="UnityEngine.LightmapSettings" preserve="all" />
-    <type fullname="UnityEngine.LightProbes" preserve="all" />
     <type fullname="UnityEngine.Material" preserve="all" />
     <type fullname="UnityEngine.Mesh" preserve="all" />
     <type fullname="UnityEngine.MeshFilter" preserve="all" />
@@ -280,9 +276,9 @@
     <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent`2" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.ExposedReference`1" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Playables.PlayableDirector" preserve="all" />
@@ -300,6 +296,7 @@
   </assembly>
   <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
     <type fullname="UnityEngine.UI.Button" preserve="all" />
     <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
     <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
