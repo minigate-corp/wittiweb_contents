@@ -3,7 +3,6 @@
     <type fullname="AirarManager" preserve="all" />
     <type fullname="AniamtionEvent" preserve="all" />
     <type fullname="ARLiveSketchColorMapping" preserve="all" />
-    <type fullname="CFX_AutoDestructShuriken" preserve="all" />
     <type fullname="CommonCaptureResultPopup" preserve="all" />
     <type fullname="CommonMessagePopup" preserve="all" />
     <type fullname="CommonPopup" preserve="all" />
