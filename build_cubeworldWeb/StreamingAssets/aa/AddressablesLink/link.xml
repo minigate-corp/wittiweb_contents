@@ -1,13 +1,8 @@
 <linker>
   <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="AlbumItemCellView" preserve="all" />
-    <type fullname="AlbumPopup" preserve="all" />
-    <type fullname="AlbumScrollView" preserve="all" />
     <type fullname="AniamtionEvent" preserve="all" />
     <type fullname="CFX_AutoDestructShuriken" preserve="all" />
     <type fullname="CFX_ShurikenThreadFix" preserve="all" />
-    <type fullname="CommonCaptureResultPopup" preserve="all" />
-    <type fullname="CommonMessagePopup" preserve="all" />
     <type fullname="CommonPopup" preserve="all" />
     <type fullname="CubeWorldCaptureView" preserve="all" />
     <type fullname="CubeWorldCharacterControl" preserve="all" />
@@ -39,14 +34,9 @@
   <assembly fullname="DOTweenPro, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="DG.Tweening.DOTweenVisualManager" preserve="all" />
   </assembly>
-  <assembly fullname="EnhancedScroller_asmdef, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="EnhancedUI.EnhancedScroller.EnhancedScroller" preserve="all" />
-  </assembly>
   <assembly fullname="Luck9kr.Uisystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="Luck9kr.Uisystem.ContentSizeFitterExtend" preserve="all" />
     <type fullname="Luck9kr.Uisystem.CustomButton" preserve="all" />
     <type fullname="Luck9kr.Uisystem.FullScreenWidget" preserve="all" />
-    <type fullname="Luck9kr.Uisystem.ToggleExtend" preserve="all" />
   </assembly>
   <assembly fullname="Nobi.UiRoundedCorners, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="Nobi.UiRoundedCorners.ImageWithRoundedCorners" preserve="all" />
@@ -172,14 +162,10 @@
     <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
     <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
     <type fullname="UnityEngine.UI.Image" preserve="all" />
-    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
     <type fullname="UnityEngine.UI.Mask" preserve="all" />
-    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
     <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
     <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
     <type fullname="UnityEngine.UI.Slider" preserve="all" />
-    <type fullname="UnityEngine.UI.Toggle" preserve="all" />
-    <type fullname="UnityEngine.UI.ToggleGroup" preserve="all" />
     <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
     <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
@@ -189,7 +175,6 @@
     <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.UI.Toggle/ToggleEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -210,8 +195,5 @@
     <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
   </assembly>
 </linker>
