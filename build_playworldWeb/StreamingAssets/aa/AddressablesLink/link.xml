@@ -7,8 +7,29 @@
     <type fullname="ContentInput" preserve="all" />
     <type fullname="CurvedWorldController" preserve="all" />
     <type fullname="CurvedWorldFollower" preserve="all" />
+    <type fullname="EnglishClimber" preserve="all" />
+    <type fullname="EnglishFloater" preserve="all" />
+    <type fullname="EnglishPressButton" preserve="all" />
+    <type fullname="EnglishQuizBox" preserve="all" />
+    <type fullname="EnglishStairs" preserve="all" />
+    <type fullname="EnglishWorldCamera" preserve="all" />
+    <type fullname="EnglishWorldManager" preserve="all" />
+    <type fullname="EnglishWorldView" preserve="all" />
     <type fullname="ExceptionPopup" preserve="all" />
     <type fullname="FloatingJoystick" preserve="all" />
+    <type fullname="HangulBall" preserve="all" />
+    <type fullname="HangulBallShadow" preserve="all" />
+    <type fullname="HangulFloor" preserve="all" />
+    <type fullname="HangulGoal" preserve="all" />
+    <type fullname="HangulScenery" preserve="all" />
+    <type fullname="HangulTiltInput" preserve="all" />
+    <type fullname="HangulWallPiece" preserve="all" />
+    <type fullname="HangulWorldBoard" preserve="all" />
+    <type fullname="HangulWorldCamera" preserve="all" />
+    <type fullname="HangulWorldManager" preserve="all" />
+    <type fullname="HangulWorldView" preserve="all" />
+    <type fullname="LobbyReturnButton" preserve="all" />
+    <type fullname="LobbyView" preserve="all" />
     <type fullname="MathWorldCamera" preserve="all" />
     <type fullname="MathWorldManager" preserve="all" />
     <type fullname="MathWorldPlayer" preserve="all" />
@@ -18,6 +39,8 @@
     <type fullname="SFXUIButtonEvent" preserve="all" />
     <type fullname="WorldScroller" preserve="all" />
     <type fullname="WV_UIMamager" preserve="all" />
+    <type fullname="HangulMazeLevel" preserve="nothing" serialized="true" />
+    <type fullname="HangulScenery/Prop" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="DG.Tweening.DOTweenAnimation" preserve="all" />
@@ -27,6 +50,10 @@
   </assembly>
   <assembly fullname="DOTweenPro, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="DG.Tweening.DOTweenVisualManager" preserve="all" />
+  </assembly>
+  <assembly fullname="LitMotion.Animation, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="LitMotion.Animation.LitMotionAnimation" preserve="all" />
+    <type fullname="LitMotion.Animation.Components.TransformScaleAnimation" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Luck9kr.Uisystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="Luck9kr.Uisystem.ContentSizeFitterExtend" preserve="all" />
@@ -93,6 +120,7 @@
   </assembly>
   <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Camera" preserve="all" />
@@ -127,6 +155,9 @@
   </assembly>
   <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.PhysicsMaterial" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
@@ -152,6 +183,7 @@
   </assembly>
   <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
     <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.TextCoreFontEngineModule">
